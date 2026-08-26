@@ -1,0 +1,11 @@
+{
+  "name": "cgm-anomaly-detection",
+  "version": "4.3.0",
+  "description": "CGM sensor anomaly detection — 9-class feature layer calibrated on 493K sensors (Kappa 0.875)",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": ["index.ts"],
+  "keywords": ["cgm", "glucose", "anomaly-detection", "sensor-quality", "diabetes"],
+  "license": "MIT",
+  "dependencies": {}
+}
